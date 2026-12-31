@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "base_version": "0.411a",
+  "base_version": "0.8a",
   "latest_version": "0.8a",
   "entry_scene": "res://Scenes/Intro.tscn",
   "notes": "The newest version of Tentacle Codex",
