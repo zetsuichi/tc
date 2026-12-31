@@ -10,7 +10,7 @@
       "requires": "0.81a",
       "url": "https://github.com/zetsuichi/tc/releases/download/0.82a/0.82a.pck",
       "sha256": "7a30b536be555acf2d94c337dc1e6b5a531436461a2db8b5f5d3eae27ac158b0"
-    },
+    }
     {
       "version": "0.83a",
       "requires": "0.82a",
