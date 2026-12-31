@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "latest_version": "0.8a",
-  "notes": "Newest version of Tentacle Codex",
+  "notes": "The newest version of Tentacle Codex",
   "archive": {
     "url": "https://github.com/zetsuichi/tc/releases/download/0.8a/Tentacle.Codex.zip",
     "sha256": "a98713a75db4be9bbd0ae154e4e945b394a2b3f98f54a040dd6fb8719b2deeff",
