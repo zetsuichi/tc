@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "latest_version": "b1.0",
+  "latest_version": "b1.1",
   "notes": "The newest version of Tentacle Codex",
   "archive": {
-    "url": "https://github.com/zetsuichi/tc/releases/download/Beta1.0/Tentacle.Codex.zip",
-    "sha256": "ac77dcba576f2e371ddb60e404fca58a5e6f4c43361ddc76e993b51195b7cdcf",
+    "url": "https://github.com/zetsuichi/tc/releases/download/b1.1/Tentacle.Codex.zip",
+    "sha256": "ec20234da5339b35b2633690f197e3ce6fa7f639ab1c63c1eb23527b276d600b",
     "size_bytes": 0,
     "root_dir": "",
     "executable": "Tentacle Codex.exe"
